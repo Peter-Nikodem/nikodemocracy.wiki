@@ -1,0 +1,1 @@
+![Use cases](http://i.imgur.com/BSLH68q.png)
